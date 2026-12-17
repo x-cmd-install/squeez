@@ -37,22 +37,22 @@ Total: **48,027** lines of code across **276** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 265 · **Forks**: 34 · **Open issues**: 131 · **Contributors**: 10
+- **Stars**: 266 · **Forks**: 34 · **Open issues**: 132 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 143 · **Open PRs**: 0 · **Closed issues**: 131 · **Open issues**: 0 · **Commits**: 641
+- **Releases**: 1 · **Merged PRs**: 143 · **Open PRs**: 1 · **Closed issues**: 131 · **Open issues**: 1 · **Commits**: 641
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 1 | 0 | 1 | 0 | 19 |
-| last60d | 2026-10-17 | 1 | 12 | 0 | 8 | 0 | 39 |
-| 90d | 2026-09-17 | 1 | 26 | 0 | 26 | 0 | 95 |
-| last180d | 2026-06-19 | 1 | 67 | 0 | 70 | 0 | 278 |
-| 360d | 2025-12-21 | 1 | 143 | 0 | 131 | 0 | 572 |
-| last720d | 2024-12-26 | 1 | 143 | 0 | 131 | 0 | 641 |
+| 30d | 2026-11-17 | 1 | 1 | 1 | 1 | 1 | 19 |
+| last60d | 2026-10-18 | 1 | 12 | 1 | 8 | 1 | 39 |
+| 90d | 2026-09-18 | 1 | 26 | 1 | 26 | 1 | 95 |
+| last180d | 2026-06-20 | 1 | 67 | 1 | 70 | 1 | 278 |
+| 360d | 2025-12-22 | 1 | 143 | 1 | 131 | 1 | 572 |
+| last720d | 2024-12-27 | 1 | 143 | 1 | 131 | 1 | 641 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for squeez lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:11:34Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:38:06Z._
