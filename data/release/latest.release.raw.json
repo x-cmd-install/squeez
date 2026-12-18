@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/457209593",
-  "assets_url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/457209593/assets",
-  "upload_url": "https://uploads.github.com/repos/claudioemmanuel/squeez/releases/457209593/assets{?name,label}",
-  "html_url": "https://github.com/claudioemmanuel/squeez/releases/tag/v1.50.0",
-  "id": 457209593,
+  "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/486328170",
+  "assets_url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/486328170/assets",
+  "upload_url": "https://uploads.github.com/repos/claudioemmanuel/squeez/releases/486328170/assets{?name,label}",
+  "html_url": "https://github.com/claudioemmanuel/squeez/releases/tag/v1.51.0",
+  "id": 486328170,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORuYkV84bQHb5",
-  "tag_name": "v1.50.0",
+  "node_id": "RE_kwDORuYkV84c_Mdq",
+  "tag_name": "v1.51.0",
   "target_commitish": "main",
-  "name": "v1.50.0",
+  "name": "v1.51.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-23T18:01:24Z",
-  "updated_at": "2026-11-24T19:04:36Z",
-  "published_at": "2026-11-24T19:04:35Z",
+  "created_at": "2026-12-17T12:19:50Z",
+  "updated_at": "2026-12-17T12:21:38Z",
+  "published_at": "2026-12-17T12:21:37Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/788474539",
-      "id": 788474539,
-      "node_id": "RA_kwDORuYkV84u_yqr",
+      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/895710210",
+      "id": 895710210,
+      "node_id": "RA_kwDORuYkV841Y3QC",
       "name": "checksums.sha256",
       "label": "",
       "uploader": {
@@ -66,16 +66,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 354,
-      "digest": "sha256:8ef84237ca61bb64cd7ec4dc7da492161f2c2330609256f55f469b720b53be4c",
-      "download_count": 271,
-      "created_at": "2026-11-24T19:04:35Z",
-      "updated_at": "2026-11-24T19:04:35Z",
-      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/checksums.sha256"
+      "digest": "sha256:7a65fb74aec3943bfd195db14bb21f562b938382f137d9dec750662098769e28",
+      "download_count": 14,
+      "created_at": "2026-12-17T12:21:37Z",
+      "updated_at": "2026-12-17T12:21:38Z",
+      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/checksums.sha256"
     },
     {
-      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/788474531",
-      "id": 788474531,
-      "node_id": "RA_kwDORuYkV84u_yqj",
+      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/895710211",
+      "id": 895710211,
+      "node_id": "RA_kwDORuYkV841Y3QD",
       "name": "squeez-linux-aarch64",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2101672,
-      "digest": "sha256:6fc4ac3669c083c6d87d1e1e12df562c41149704f0abeb05e106e01d774a66c1",
-      "download_count": 18,
-      "created_at": "2026-11-24T19:04:35Z",
-      "updated_at": "2026-11-24T19:04:36Z",
-      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-linux-aarch64"
+      "size": 2167208,
+      "digest": "sha256:c117b4d8a87f912c4d712266bf048d9af1fe29b8801a9f9a6e166fbe98d0a29d",
+      "download_count": 2,
+      "created_at": "2026-12-17T12:21:37Z",
+      "updated_at": "2026-12-17T12:21:38Z",
+      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-aarch64"
     },
     {
-      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/788474532",
-      "id": 788474532,
-      "node_id": "RA_kwDORuYkV84u_yqk",
+      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/895710215",
+      "id": 895710215,
+      "node_id": "RA_kwDORuYkV841Y3QH",
       "name": "squeez-linux-x86_64",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2425800,
-      "digest": "sha256:20e3b0eaec5be5e5f79128e311399597829cac50d0fe28782fadeb811c6bed0c",
-      "download_count": 381,
-      "created_at": "2026-11-24T19:04:35Z",
-      "updated_at": "2026-11-24T19:04:36Z",
-      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-linux-x86_64"
+      "size": 2454472,
+      "digest": "sha256:d67e36c9cd01803e845582dab8659eff1b6eb85254e858b631bddb8ee9d30b9a",
+      "download_count": 25,
+      "created_at": "2026-12-17T12:21:37Z",
+      "updated_at": "2026-12-17T12:21:38Z",
+      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-x86_64"
     },
     {
-      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/788474528",
-      "id": 788474528,
-      "node_id": "RA_kwDORuYkV84u_yqg",
+      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/895710214",
+      "id": 895710214,
+      "node_id": "RA_kwDORuYkV841Y3QG",
       "name": "squeez-macos-universal",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 4189248,
-      "digest": "sha256:61c9b089d31d09af39af34709860395ab62d507fd2f56bc545c1bdea9de470cb",
-      "download_count": 89,
-      "created_at": "2026-11-24T19:04:35Z",
-      "updated_at": "2026-11-24T19:04:36Z",
-      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-macos-universal"
+      "size": 4255040,
+      "digest": "sha256:cd058890750233b79aec43b292bbc0c38298ae2eda80524016c59a5e0c09c95a",
+      "download_count": 7,
+      "created_at": "2026-12-17T12:21:37Z",
+      "updated_at": "2026-12-17T12:21:38Z",
+      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-macos-universal"
     },
     {
-      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/788474533",
-      "id": 788474533,
-      "node_id": "RA_kwDORuYkV84u_yql",
+      "url": "https://api.github.com/repos/claudioemmanuel/squeez/releases/assets/895710212",
+      "id": 895710212,
+      "node_id": "RA_kwDORuYkV841Y3QE",
       "name": "squeez-windows-x86_64.exe",
       "label": "",
       "uploader": {
@@ -209,15 +209,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2767360,
-      "digest": "sha256:bc0aa3f262f34677e7d8edc76ef80892b1af0f3e4a1b739e95dfff20ea6bbd03",
-      "download_count": 241,
-      "created_at": "2026-11-24T19:04:35Z",
-      "updated_at": "2026-11-24T19:04:36Z",
-      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-windows-x86_64.exe"
+      "size": 2798592,
+      "digest": "sha256:f444f6adc3863d706212c93d6fc415e77576c56dbc939b096a032de54e2ed7b7",
+      "download_count": 7,
+      "created_at": "2026-12-17T12:21:37Z",
+      "updated_at": "2026-12-17T12:21:38Z",
+      "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-windows-x86_64.exe"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/claudioemmanuel/squeez/tarball/v1.50.0",
-  "zipball_url": "https://api.github.com/repos/claudioemmanuel/squeez/zipball/v1.50.0",
-  "body": "### Added\n- feat(gateway-sim): measure what an API-level gateway would add, read-only\n- feat(wrap): signal AI_AGENT to wrapped commands\n- feat(memory): session-start memory scoped to the repo, across hosts\n- feat(export): content-free team metrics as JSON or OTLP\n- feat(budget): advise before an expensive command in a nearly full window\n- feat(filters): installable filter-DSL packs with a test gate\n- feat(discover): suggest a filter-DSL rule from a weak command's output\n- feat(read): send a hunk, not the file, when a re-read changed little\n- feat(retrieve): learn from squeez_retrieve which handlers cut too much\n- feat(images): downscale oversized screenshots in MCP results\n- feat(receipt): squeez receipt prices what squeez saved\n- feat(setup): limit host registration with --host=a,b or SQUEEZ_HOSTS\n- feat(context): per-session context files for concurrent sessions\n- feat(hooks): host-contract canary for Claude Code hook payloads\n\n### Changed\n- docs: renew the README and update the repo guide for the new features\n- style(receipt): use is_multiple_of for digit grouping\n\n**Full changelog**: https://github.com/claudioemmanuel/squeez/compare/v1.49.3...v1.50.0\n"
+  "tarball_url": "https://api.github.com/repos/claudioemmanuel/squeez/tarball/v1.51.0",
+  "zipball_url": "https://api.github.com/repos/claudioemmanuel/squeez/zipball/v1.51.0",
+  "body": "### Added\n- feat(buddy): show rank and XP under the duck instead of name and mood\n- feat(buddy): speech-bubble reactions, session mood and achievements\n\n**Full changelog**: https://github.com/claudioemmanuel/squeez/compare/v1.50.0...v1.51.0\n"
 }
