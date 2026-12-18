@@ -14,12 +14,12 @@ x install squeez
 
 ## Code insight
 
-Total: **48,027** lines of code across **276** files in the top 5 languages.
+Total: **48,975** lines of code across **289** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 41,986 | 2,377 | 3,726 | 220 |
-| JavaScript | 2,847 | 515 | 387 | 23 |
+| Rust | 42,000 | 2,377 | 3,726 | 220 |
+| JavaScript | 3,781 | 628 | 508 | 36 |
 | Json | 1,408 | 0 | 0 | 5 |
 | Python | 863 | 35 | 141 | 4 |
 | Sh | 518 | 221 | 87 | 24 |
@@ -31,8 +31,8 @@ Total: **48,027** lines of code across **276** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.50.0` (2026-11-24)
-- **Last commit**: 2026-11-24
+- **Latest**: `v1.51.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,28 +41,28 @@ Total: **48,027** lines of code across **276** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 143 · **Open PRs**: 1 · **Closed issues**: 131 · **Open issues**: 1 · **Commits**: 641
+- **Releases**: 1 · **Merged PRs**: 144 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 0 · **Commits**: 647
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 1 | 1 | 1 | 1 | 19 |
-| last60d | 2026-10-18 | 1 | 12 | 1 | 8 | 1 | 39 |
-| 90d | 2026-09-18 | 1 | 26 | 1 | 26 | 1 | 95 |
-| last180d | 2026-06-20 | 1 | 67 | 1 | 70 | 1 | 278 |
-| 360d | 2025-12-22 | 1 | 143 | 1 | 131 | 1 | 572 |
-| last720d | 2024-12-27 | 1 | 143 | 1 | 131 | 1 | 641 |
+| 30d | 2026-11-18 | 1 | 2 | 0 | 2 | 0 | 23 |
+| last60d | 2026-10-19 | 1 | 8 | 0 | 8 | 0 | 43 |
+| 90d | 2026-09-19 | 1 | 27 | 0 | 27 | 0 | 99 |
+| last180d | 2026-06-21 | 1 | 67 | 0 | 70 | 0 | 282 |
+| 360d | 2025-12-23 | 1 | 144 | 0 | 132 | 0 | 576 |
+| last720d | 2024-12-28 | 1 | 144 | 0 | 132 | 0 | 647 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/checksums.sha256) | 354 B | `other` |
-| [squeez-linux-aarch64](https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-linux-aarch64) | 2.0 MiB | `native/linux/arm64` |
-| [squeez-linux-x86_64](https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-linux-x86_64) | 2.3 MiB | `native/linux/x64` |
-| [squeez-macos-universal](https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-macos-universal) | 4.0 MiB | `native/darwin/x64` |
-| [squeez-windows-x86_64.exe](https://github.com/claudioemmanuel/squeez/releases/download/v1.50.0/squeez-windows-x86_64.exe) | 2.6 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/checksums.sha256) | 354 B | `other` |
+| [squeez-linux-aarch64](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-aarch64) | 2.1 MiB | `native/linux/arm64` |
+| [squeez-linux-x86_64](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-x86_64) | 2.3 MiB | `native/linux/x64` |
+| [squeez-macos-universal](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-macos-universal) | 4.1 MiB | `native/darwin/x64` |
+| [squeez-windows-x86_64.exe](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-windows-x86_64.exe) | 2.7 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for squeez lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:38:06Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:21:28Z._
