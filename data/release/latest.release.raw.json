@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 354,
       "digest": "sha256:7a65fb74aec3943bfd195db14bb21f562b938382f137d9dec750662098769e28",
-      "download_count": 115,
+      "download_count": 122,
       "created_at": "2026-12-17T12:21:37Z",
       "updated_at": "2026-12-17T12:21:38Z",
       "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2167208,
       "digest": "sha256:c117b4d8a87f912c4d712266bf048d9af1fe29b8801a9f9a6e166fbe98d0a29d",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-17T12:21:37Z",
       "updated_at": "2026-12-17T12:21:38Z",
       "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-aarch64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2454472,
       "digest": "sha256:d67e36c9cd01803e845582dab8659eff1b6eb85254e858b631bddb8ee9d30b9a",
-      "download_count": 224,
+      "download_count": 277,
       "created_at": "2026-12-17T12:21:37Z",
       "updated_at": "2026-12-17T12:21:38Z",
       "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-x86_64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4255040,
       "digest": "sha256:cd058890750233b79aec43b292bbc0c38298ae2eda80524016c59a5e0c09c95a",
-      "download_count": 41,
+      "download_count": 46,
       "created_at": "2026-12-17T12:21:37Z",
       "updated_at": "2026-12-17T12:21:38Z",
       "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-macos-universal"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2798592,
       "digest": "sha256:f444f6adc3863d706212c93d6fc415e77576c56dbc939b096a032de54e2ed7b7",
-      "download_count": 54,
+      "download_count": 58,
       "created_at": "2026-12-17T12:21:37Z",
       "updated_at": "2026-12-17T12:21:38Z",
       "browser_download_url": "https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-windows-x86_64.exe"
