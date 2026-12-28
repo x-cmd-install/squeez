@@ -47,12 +47,12 @@ Total: **48,975** lines of code across **289** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 1 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-28 | 1 | 4 | 0 | 4 | 0 | 43 |
-| 90d | 2026-09-28 | 1 | 26 | 0 | 25 | 0 | 96 |
-| last180d | 2026-06-30 | 1 | 54 | 0 | 59 | 0 | 281 |
-| 360d | 2026-01-01 | 1 | 144 | 0 | 132 | 0 | 576 |
-| last720d | 2025-01-06 | 1 | 144 | 0 | 132 | 0 | 647 |
+| 30d | 2026-11-28 | 1 | 1 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-29 | 1 | 4 | 0 | 3 | 0 | 0 |
+| 90d | 2026-09-29 | 1 | 26 | 0 | 25 | 0 | 0 |
+| last180d | 2026-07-01 | 1 | 52 | 0 | 57 | 0 | 0 |
+| 360d | 2026-01-02 | 1 | 144 | 0 | 132 | 0 | 0 |
+| last720d | 2025-01-07 | 1 | 144 | 0 | 132 | 0 | 647 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for squeez lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:41:04Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:38:56Z._
