@@ -14,15 +14,15 @@ x install squeez
 
 ## Code insight
 
-Total: **48,975** lines of code across **289** files in the top 5 languages.
+Total: **50,350** lines of code across **293** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 42,000 | 2,377 | 3,726 | 220 |
-| JavaScript | 3,781 | 628 | 508 | 36 |
+| Rust | 43,246 | 2,427 | 3,821 | 223 |
+| JavaScript | 3,883 | 641 | 520 | 37 |
 | Json | 1,408 | 0 | 0 | 5 |
-| Python | 863 | 35 | 141 | 4 |
-| Sh | 518 | 221 | 87 | 24 |
+| Python | 875 | 37 | 145 | 4 |
+| Sh | 528 | 234 | 88 | 24 |
 
 ## Source
 
@@ -31,38 +31,38 @@ Total: **48,975** lines of code across **289** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.51.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Latest**: `v1.52.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 269 · **Forks**: 35 · **Open issues**: 132 · **Contributors**: 10
+- **Stars**: 270 · **Forks**: 35 · **Open issues**: 134 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 144 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 0 · **Commits**: 647
+- **Releases**: 1 · **Merged PRs**: 146 · **Open PRs**: 0 · **Closed issues**: 134 · **Open issues**: 0 · **Commits**: 672
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 3 | 0 | 3 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 26 | 0 | 23 | 0 | 0 |
-| last180d | 2026-07-02 | 1 | 52 | 0 | 57 | 0 | 0 |
-| 360d | 2026-01-03 | 1 | 144 | 0 | 132 | 0 | 0 |
-| last720d | 2025-01-08 | 1 | 144 | 0 | 132 | 0 | 647 |
+| 30d | 2026-11-30 | 1 | 3 | 0 | 3 | 0 | 27 |
+| last60d | 2026-10-31 | 1 | 5 | 0 | 5 | 0 | 50 |
+| 90d | 2026-10-01 | 1 | 28 | 0 | 25 | 0 | 118 |
+| last180d | 2026-07-03 | 1 | 54 | 0 | 59 | 0 | 283 |
+| 360d | 2026-01-04 | 1 | 146 | 0 | 134 | 0 | 599 |
+| last720d | 2025-01-09 | 1 | 146 | 0 | 134 | 0 | 672 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/checksums.sha256) | 354 B | `other` |
-| [squeez-linux-aarch64](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-aarch64) | 2.1 MiB | `native/linux/arm64` |
-| [squeez-linux-x86_64](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-linux-x86_64) | 2.3 MiB | `native/linux/x64` |
-| [squeez-macos-universal](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-macos-universal) | 4.1 MiB | `native/darwin/x64` |
-| [squeez-windows-x86_64.exe](https://github.com/claudioemmanuel/squeez/releases/download/v1.51.0/squeez-windows-x86_64.exe) | 2.7 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/claudioemmanuel/squeez/releases/download/v1.52.0/checksums.sha256) | 354 B | `other` |
+| [squeez-linux-aarch64](https://github.com/claudioemmanuel/squeez/releases/download/v1.52.0/squeez-linux-aarch64) | 2.1 MiB | `native/linux/arm64` |
+| [squeez-linux-x86_64](https://github.com/claudioemmanuel/squeez/releases/download/v1.52.0/squeez-linux-x86_64) | 2.4 MiB | `native/linux/x64` |
+| [squeez-macos-universal](https://github.com/claudioemmanuel/squeez/releases/download/v1.52.0/squeez-macos-universal) | 4.2 MiB | `native/darwin/x64` |
+| [squeez-windows-x86_64.exe](https://github.com/claudioemmanuel/squeez/releases/download/v1.52.0/squeez-windows-x86_64.exe) | 2.8 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for squeez lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:06:34Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:35:39Z._
